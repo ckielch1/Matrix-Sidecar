@@ -5,7 +5,7 @@
 [Matrix-Sidecar-0.4.1-win-x64.zip](Matrix-Sidecar-0.4.1-win-x64.zip)
 
 1. Extract the zip.
-2. Run **MatrixSidecar.exe**.
+2. Run **MatrixSidecar.exe**. If SmartScreen warns, choose **More info > Run anyway**.
 3. Follow the **Setup guide** in the app.
 
 ## Linux
