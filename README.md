@@ -2,7 +2,10 @@
 
 ## Windows
 
-[Matrix-Sidecar-0.4.1-win-x64.zip](Matrix-Sidecar-0.4.1-win-x64.zip)
+[Matrix-Sidecar-0.4.2-win-x64.zip](Matrix-Sidecar-0.4.2-win-x64.zip)
+
+Windows 11 (x64). The only thing it may need installed is the .NET 10 Desktop Runtime; if it's missing,
+Windows offers the download when the app starts.
 
 1. Extract the zip.
 2. Run **MatrixSidecar.exe**. If SmartScreen warns, choose **More info > Run anyway**.
