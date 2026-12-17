@@ -2,7 +2,7 @@
 
 ## Windows
 
-[Matrix-Sidecar-0.4.4-win-x64.zip](Matrix-Sidecar-0.4.4-win-x64.zip)
+[Matrix-Sidecar-0.4.5-win-x64.zip](Matrix-Sidecar-0.4.5-win-x64.zip)
 
 Windows 11 (x64). The only thing it may need installed is the .NET 10 Desktop Runtime; if it's missing,
 Windows offers the download when the app starts.
@@ -13,15 +13,15 @@ Windows offers the download when the app starts.
 
 ## Linux
 
-[Matrix-Sidecar-0.4.4-linux-x64.tar.gz](Matrix-Sidecar-0.4.4-linux-x64.tar.gz) (not yet tested)
+[Matrix-Sidecar-0.4.5-linux-x64.tar.gz](Matrix-Sidecar-0.4.5-linux-x64.tar.gz) (not yet tested)
 
-1. `tar -xzf Matrix-Sidecar-0.4.4-linux-x64.tar.gz`
+1. `tar -xzf Matrix-Sidecar-0.4.5-linux-x64.tar.gz`
 2. `sh install.sh` in the unpacked folder.
 3. Start **Matrix-Sidecar** from the Applications menu and follow the **Setup guide**.
 
 ## macOS
 
-[Matrix-Sidecar-0.4.4-macos-arm64.zip](Matrix-Sidecar-0.4.4-macos-arm64.zip) (not yet tested on a Mac: built and
+[Matrix-Sidecar-0.4.5-macos-arm64.zip](Matrix-Sidecar-0.4.5-macos-arm64.zip) (not yet tested on a Mac: built and
 unit-tested on GitHub's macOS runners only)
 
 macOS 26 or later, Apple silicon.
