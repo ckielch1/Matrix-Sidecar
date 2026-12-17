@@ -31,4 +31,8 @@ macOS 26 or later, Apple silicon.
    **Done**, then go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**. macOS asks
    again after each update.
 3. Follow the **Setup guide** in the app. To forward notifications it needs **Full Disk Access** (System Settings >
-   Privacy & Security > Full Disk Access).
+   Privacy & Security > Full Disk Access). macOS has no public way for an app to read other apps' notifications, so
+   Matrix-Sidecar reads Notification Center's own database, and Full Disk Access is the only permission that opens it.
+   The app opens that one file read-only, once a second, and never writes to it or logs it, but macOS can't narrow the
+   permission to one file. Without it everything else works; only forwarding stops. Turn it off and on again after each
+   update.
