@@ -21,8 +21,7 @@ Windows offers the download when the app starts.
 
 ## macOS
 
-[Matrix-Sidecar-0.4.6-macos-arm64.zip](Matrix-Sidecar-0.4.6-macos-arm64.zip) (not yet tested on a Mac: built and
-unit-tested on GitHub's macOS runners only)
+[Matrix-Sidecar-0.4.6-macos-arm64.zip](Matrix-Sidecar-0.4.6-macos-arm64.zip)
 
 macOS 26 or later, Apple silicon.
 
